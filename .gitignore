@@ -1,0 +1,8 @@
+.env
+.env
+__pycache__/
+*.pyc
+audio_test/
+audio_chunks/
+exports/
+
